@@ -1,0 +1,33 @@
+.dur-container {
+  background: #fff5f0;
+}
+
+.btn {
+  font-size: 0.95rem;
+  padding: 14px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.5px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.btn-start {
+  background: #715146;
+  color: #F3D8DD;
+  border: 1.5px solid #8a6458;
+}
+
+.btn-start:hover {
+  background: #5e4039;
+}
+
+.btn-start:disabled {
+  background: #b09088;
+  border-color: #b09088;
+  cursor: not-allowed;
+}
+
+.timer-display {
+  color: #715146;
+}

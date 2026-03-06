@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #F3D8DD;
+  color: #482E2E;
+  font-family: 'Georgia', serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 50px 24px;
+}
+
+.app-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #482E2E;
+  margin-bottom: 8px;
+  letter-spacing: -1px;
+}
+
+.app-subtitle {
+  font-size: 1rem;
+  color: #9e7b7b;
+  margin-bottom: 32px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-btn {
+  background: #715146;
+  color: #F3D8DD;
+  border: 1.5px solid #8a6458;
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-family: 'Georgia', serif;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: border-color 0.2s, background 0.2s;
+  letter-spacing: 0.3px;
+  box-shadow: 0 2px 8px rgba(72, 46, 46, 0.06);
+}
+
+.menu-btn:hover {
+  background: #5e4039;
+  border-color: #a07868;
+}
+
+.exercise-container {
+  border-radius: 20px;
+  padding: 44px 30px;
+  text-align: center;
+  margin-top: 10px;
+  box-shadow: 0 4px 20px rgba(72, 46, 46, 0.1);
+}
+
+.exercise-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #482E2E;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+}
+
+.counter-display {
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.counter-label {
+  font-size: 0.8rem;
+  color: #9e7b7b;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-reset {
+  background: transparent;
+  color: #715146;
+  font-size: 0.95rem;
+  padding: 14px 28px;
+  border: 1.5px solid #8a6458;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.5px;
+}
+
+.btn-reset:hover {
+  border-color: #715146;
+  color: #482E2E;
+}
+
+.back-btn {
+  background: transparent;
+  color: #715146;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  margin-bottom: 24px;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.back-btn:hover {
+  color: #482E2E;
+}
+
+.laps-list {
+  margin-top: 24px;
+  text-align: left;
+}
+
+.lap-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #c9a8b0;
+  font-size: 0.95rem;
+  color: #482E2E;
+  list-style: none;
+}

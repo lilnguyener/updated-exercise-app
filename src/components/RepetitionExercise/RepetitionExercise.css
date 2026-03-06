@@ -1,0 +1,23 @@
+.rep-container {
+  background: #fff5f0;
+}
+
+.btn {
+  font-size: 0.95rem;
+  padding: 14px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.5px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.btn-primary {
+  background: #715146;
+  color: #F3D8DD;
+  border: 1.5px solid #8a6458;
+}
+
+.btn-primary:hover {
+  background: #5e4039;
+}

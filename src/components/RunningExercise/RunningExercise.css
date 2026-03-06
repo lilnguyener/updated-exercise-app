@@ -1,0 +1,52 @@
+.run-container {
+  background: #fff5f0;
+}
+
+.btn {
+  font-size: 0.95rem;
+  padding: 14px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.5px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.btn-primary {
+  background: #715146;
+  color: #F3D8DD;
+  border: 1.5px solid #8a6458;
+}
+
+.btn-primary:hover {
+  background: #5e4039;
+}
+
+.btn-start {
+  background: #715146;
+  color: #F3D8DD;
+  border: 1.5px solid #8a6458;
+}
+
+.btn-start:hover {
+  background: #5e4039;
+}
+
+.lap-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #c9a8b0;
+  font-size: 0.95rem;
+  color: #482E2E;
+  list-style: none;
+}
+
+.lap-split {
+  font-weight: 700;
+  color: #482E2E;
+}
+
+.lap-total {
+  color: #9e7b7b;
+}
